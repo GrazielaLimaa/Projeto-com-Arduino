@@ -19,13 +19,13 @@ void loop() {
 int valorSound = digitalRead(sound);
 if (valorSound == HIGH) {
 if(ligado == true){
-Serial.println(&quot;Som não Detectado&quot;);
+Serial.println("Som não Detectado");
 digitalWrite(led1, LOW);
 digitalWrite(led2, LOW);
 digitalWrite(led3, LOW);
 ligado = false;
 }else{
-Serial.println(&quot;Som Detectado&quot;);
+Serial.println("Som Detectado");
 digitalWrite(led1, HIGH);
 digitalWrite(led2, HIGH);
 digitalWrite(led3, HIGH);
